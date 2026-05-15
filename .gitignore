@@ -6,4 +6,6 @@ build/
 .env.*
 !.env.example
 coverage/
-
+dashboard-verification.png
+hub-intelligence-dashboard.png
+dist/

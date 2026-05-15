@@ -22,7 +22,7 @@ Build an agentic operating system that helps teams run physical or community hub
 
 ## MVP Hypothesis
 
-The first useful version should produce a daily hub operations brief and support event-readiness workflows for a single hub, using structured local context, a task queue, and human approval checkpoints.
+The first useful version should help local hub leaders plan, run, and follow up on events across a 3-5 hub pilot, using structured local context, a curated sponsor/collaborator directory, Slack and Calendar drafts, and human approval checkpoints.
 
 ## Non-Goals For The First Version
 
@@ -30,12 +30,12 @@ The first useful version should produce a daily hub operations brief and support
 - Replacing existing source-of-truth systems.
 - Optimizing for one geography, culture, or operating model.
 - Building every integration before the core workflow is useful.
+- Open-ended sponsor discovery outside the curated internal directory.
 
 ## Success Signals
 
-- Hub managers trust the daily brief enough to use it repeatedly.
+- Hub leaders can create event plans faster than their current manual workflow.
 - Event-readiness workflows reduce missed tasks and last-minute surprises.
 - Regional leads can see cross-hub blockers without asking every hub manually.
 - Agents ask useful clarifying questions instead of guessing.
 - Every automated action has an owner, log, and review path.
-

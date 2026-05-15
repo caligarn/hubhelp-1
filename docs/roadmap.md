@@ -2,19 +2,19 @@
 
 ## Phase 0: Foundation
 
-- Define canonical hub data model.
-- Write first daily brief playbook.
-- Write first event-readiness playbook.
-- Create task, approval, and audit-log concepts.
-- Identify initial integrations and required permissions.
+- Define canonical hub data model. **Done for V1 prototype.**
+- Write first event planning playbook. **Done.**
+- Write first post-event follow-up playbook. **Done.**
+- Create task, approval, and audit-log concepts. **Done in local runtime and schema.**
+- Identify initial integrations and required permissions. **Done for Slack and Calendar draft flows.**
 
 ## Phase 1: Single-Hub Prototype
 
-- Build a local hub context store.
-- Generate daily operations briefs.
-- Run event-readiness workflows with human approval checkpoints.
-- Track open tasks and follow-ups.
-- Capture agent run logs.
+- Replace in-memory store with a Postgres-backed repository.
+- Add authenticated leader sessions and role-aware approvals.
+- Connect real Slack and Calendar APIs behind the approval executor.
+- Add event creation form instead of seeded-only events.
+- Capture measurable workload reduction after each event.
 
 ## Phase 2: Multi-Hub Operations
 
@@ -39,4 +39,3 @@
 - How should agents represent uncertainty to operators?
 - What approval model is fast enough for operations but strong enough for safety?
 - How much should playbooks be standardized versus locally adapted?
-

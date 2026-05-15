@@ -1,0 +1,16 @@
+{
+  "name": "global-hub-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Agentic event operations dashboard for local hub leaders.",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.js",
+    "check": "node --check src/*.js && node --check tests/*.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
